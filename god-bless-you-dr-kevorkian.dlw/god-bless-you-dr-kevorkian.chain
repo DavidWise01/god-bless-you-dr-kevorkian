@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 924
+slug  : god-bless-you-dr-kevorkian
+seal  : f67ce4da983ebd840eac009aea685693ca668922d3be37b782921c0a4dfd3070
+prev  : 76b47773ce6e70d361c1ed03303f85177228964264ee6440ec9da40b2a00bb3b
+link  : defe16224d49b2e17468a640eecf1b3cac5a6ceccf3cd0a74b1ab22b84491e0d
+head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
